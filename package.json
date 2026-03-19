@@ -1,0 +1,14 @@
+{
+  "name": "co3er-development",
+  "version": "3.0.0",
+  "description": "Co3er Development — source code marketplace for Discord bots and web projects.",
+  "private": true,
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "engines": {
+    "node": "18.x"
+  }
+}
